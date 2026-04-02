@@ -4,7 +4,6 @@
 
 
 <head>
-<link rel="icon" type="image/png" href="lol.png"/>
 <meta content="en-us" http-equiv="Content-Language" />
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
 <title>GOKU SOLOS</title>
@@ -51,7 +50,6 @@ li {
 <table style="width: 100%">
 	<tr>
 		<td colspan="3" class="auto-style2">
-		<img alt="de" src="../Desktop/meme%20images/Screenshot%202026-03-24%20145514.png" height="487" width="1500"/>&nbsp;&nbsp;
 		<h1 class="auto-style4"> 
 		<a href="https://en.wikipedia.org/wiki/Goku" target="_blank">GOKU</a>: WHY HE 
 		<span class="auto-style3"><em>&nbsp;<span class="auto-style5">SOLOS</span> </em></span>&nbsp;</h1>
@@ -120,13 +118,7 @@ li {
 		<td>&nbsp;</td>
 		<td>&nbsp;</td>
 	</tr>
-	<tr>
-		<td class="auto-style8">
-		<strong>Album of my goat:</strong><br />
-		<img alt="d" height="500" src="../Desktop/meme%20images/vv.png" width="500" /><img alt="f" height="500" src="../Desktop/meme%20images/fff.png" width="500" /><img alt="x" height="500" src="../Desktop/meme%20images/image.png" width="500" /><img alt="a" height="500" src="../Desktop/meme%20images/Screenshot%202026-02-24%20195255.png" width="500" /><img alt="b" height="500" src="../Desktop/meme%20images/Gw9hiRpWEAABmCd.jpg" width="500" /><img alt="f" height="500" src="../Desktop/meme%20images/FPEfZEeh.jpg" width="500" /></td>
-		<td></td>
-		<td></td>
-	</tr>
+	
 </table>
 
 </body>
